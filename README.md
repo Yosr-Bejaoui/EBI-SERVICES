@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/assets/images/readme_hero_banner_1798645853282.jpg" alt="EBI Services — Enterprise SaaS Platform & Corporate CRM" width="100%" />
+<img src="src/assets/images/hero-banner.svg" alt="EBI Services — Enterprise SaaS Platform & Corporate CRM" width="900" />
 
 # EBI Services — Enterprise SaaS Platform & Corporate CRM
 
@@ -37,7 +37,7 @@ This repository demonstrates end-to-end full-stack engineering patterns:
 ## System Architecture
 
 <p align="center">
-  <img src="src/assets/images/system_architecture_1798645855366.jpg" alt="Four-layer system architecture: React Client, Express API & RBAC Middleware, Gemini AI Engine, and Persistence Layer" width="100%" />
+  <img src="src/assets/images/system-architecture.svg" alt="System architecture: React 19 SPA, Unified Express Server, Gemini 2.5 Flash AI Engine, and Persistence Layer" width="900" />
 </p>
 
 ### Component Topology
@@ -85,11 +85,6 @@ The frontend currently writes to `clientDb.ts` for zero-latency demo isolation a
 
 ## Interface & CRM Capabilities
 
-<p align="center">
-  <img src="src/assets/images/admin_crm_preview_1798645855694.jpg" alt="Concept preview of the Admin CRM Analytics Dashboard" width="100%" />
-</p>
-<p align="center"><em>Concept visual representing the Admin CRM suite (KPI cards, revenue area chart, department breakdown donut chart, and lead pipeline table).</em></p>
-
 | Module | Component | Technical Capabilities |
 | :--- | :--- | :--- |
 | **Client Portal** | `src/components/PortalView.tsx` | Multi-tab workspace for quote request submission (with base64 file attachments), formal quote accept/reject state transitions, timezone-aware appointment booking, client–admin messaging threads, and a document vault. |
@@ -103,7 +98,7 @@ The frontend currently writes to `clientDb.ts` for zero-latency demo isolation a
 ## AI Lead Qualification Pipeline
 
 <p align="center">
-  <img src="src/assets/images/ai_lead_pipeline_1798645855225.jpg" alt="AI lead qualification pipeline routing incoming conversations through Gemini 2.5 Flash into three enterprise departments" width="100%" />
+  <img src="src/assets/images/ai-lead-pipeline.svg" alt="AI lead qualification pipeline: intake, Gemini 2.5 Flash structured extraction with heuristic fallback, and routing to Development, Recruitment, or Outsourcing" width="900" />
 </p>
 
 The server-side AI pipeline (`server.ts`) implements **lazy SDK initialization**, **structured JSON extraction**, and **deterministic fallback routing**:

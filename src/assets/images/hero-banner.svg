@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-label="EBI Services Enterprise SaaS Platform and Corporate CRM">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- Clean background card -->
+  <rect width="1120" height="260" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect width="1120" height="260" rx="14" fill="url(#grid)" opacity="0.55"/>
+  <!-- Subtle left accent bar -->
+  <rect x="0" y="0" width="8" height="260" rx="4" fill="#1E3A8A"/>
+
+  <!-- Brand mark -->
+  <g transform="translate(56, 54)">
+    <rect width="46" height="46" rx="10" fill="#1E3A8A"/>
+    <path d="M14 14h18v5H19v4h11v5H19v4h13v5H14V14z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="118" y="75" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#0F172A" letter-spacing="-0.5">EBI Services</text>
+  <text x="118" y="100" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Enterprise SaaS Platform &amp; Corporate CRM</text>
+
+  <!-- Concise summary -->
+  <text x="56" y="142" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#334155">
+    Role-based Client Portal, Admin Analytics Suite, Quote Lifecycle Engine, Appointment Scheduler,
+  </text>
+  <text x="56" y="162" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#334155">
+    and structured AI lead qualification powered by Gemini 2.5 Flash.
+  </text>
+
+  <!-- Stack tags row -->
+  <g transform="translate(56, 188)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="82" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="41" y="17" text-anchor="middle" fill="#0F172A">React 19</text>
+
+    <rect x="92" y="0" width="100" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="142" y="17" text-anchor="middle" fill="#0F172A">TypeScript</text>
+
+    <rect x="202" y="0" width="88" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="246" y="17" text-anchor="middle" fill="#0F172A">Express 4</text>
+
+    <rect x="300" y="0" width="108" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="354" y="17" text-anchor="middle" fill="#0F172A">Tailwind v4</text>
+
+    <rect x="418" y="0" width="136" height="26" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="486" y="17" text-anchor="middle" fill="#1E3A8A">Gemini 2.5 Flash</text>
+
+    <rect x="564" y="0" width="90" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="609" y="17" text-anchor="middle" fill="#0F172A">Recharts</text>
+  </g>
+
+  <!-- Right-side compact engineering specs card -->
+  <g transform="translate(765, 46)">
+    <rect width="305" height="168" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" letter-spacing="0.8">ARCHITECTURE SNAPSHOT</text>
+    <line x1="20" y1="38" x2="285" y2="38" stroke="#E2E8F0"/>
+
+    <text x="20" y="64" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#475569">REST Endpoints</text>
+    <text x="285" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#0F172A">25+ routes</text>
+
+    <text x="20" y="92" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#475569">Access Control</text>
+    <text x="285" y="92" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#0F172A">RBAC (Admin / Client)</text>
+
+    <text x="20" y="120" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#475569">AI Resilience</text>
+    <text x="285" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#0F172A">JSON Schema + Fallback</text>
+
+    <text x="20" y="148" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#475569">Runtime</text>
+    <text x="285" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#1E3A8A">Single-Port (:3000)</text>
+  </g>
+</svg>
